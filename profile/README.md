@@ -26,8 +26,8 @@ leave the decisions to people.
 | **[KCA](https://kazma.ai/apps/kca/)** | A company workspace that counts work as done when someone has approved it. | Alpha | Closed source |
 | **[HypertFit](https://kazma.ai/apps/hypertfit/)** | A coach sets a dated program, and the athlete trains and eats to today's plan. | Alpha | Closed source |
 | **[ShipX](https://kazma.ai/apps/shipx/)** | An AI agent that answers customers and takes orders in WhatsApp for shops in Kuwait. | Alpha | Closed source |
-| **[Kazma Proof](https://github.com/KazmaAI/KazProof)** | Shows which statements in your docs, pages and translations are wrong after a source changes. | Paused | Public code |
-| **[Kazma T3](https://github.com/KazmaAI/KazT3)** | Moves a task list forward to merge with several AI coding agents at once. | Paused | Public code |
+| **[Kazma Proof](https://github.com/KazmaAI/KazProof)** | Shows which statements in your docs, pages and translations are wrong after a source changes. | Paused | Open source (MIT) |
+| **[Kazma T3](https://github.com/KazmaAI/KazT3)** | Moves a task list forward to merge with several AI coding agents at once. | Paused | Open source (MIT) |
 
 ## How we work
 
@@ -82,8 +82,8 @@ freshwater wells, and trade routes met there. [Read the story](https://kazma.ai/
 | **[KCA](https://kazma.ai/ar/apps/kca/)** | مساحة عمل للشركة لا تَعدّ العمل منجزًا إلا بعد اعتماده. | مرحلة ألفا | مغلق المصدر |
 | **[HypertFit](https://kazma.ai/ar/apps/hypertfit/)** | يضع المدرب برنامجًا بتواريخه، ويتمرّن المتدرب ويأكل وفق خطة يومه. | مرحلة ألفا | مغلق المصدر |
 | **[ShipX](https://kazma.ai/ar/apps/shipx/)** | وكيل ذكاء اصطناعي يردّ على العملاء ويستقبل الطلبات في واتساب لمتاجر الكويت. | مرحلة ألفا | مغلق المصدر |
-| **[Kazma Proof](https://github.com/KazmaAI/KazProof/blob/main/README.ar.md)** | يبيّن أي العبارات في وثائقك وصفحاتك وترجماتك لم تعد صحيحة بعد تغيّر أحد المصادر. | متوقف حاليًا | شيفرته منشورة |
-| **[Kazma T3](https://github.com/KazmaAI/KazT3)** | يدفع قائمة مهامك حتى الدمج بعدة وكلاء برمجة في وقت واحد. | متوقف حاليًا | شيفرته منشورة |
+| **[Kazma Proof](https://github.com/KazmaAI/KazProof/blob/main/README.ar.md)** | يبيّن أي العبارات في وثائقك وصفحاتك وترجماتك لم تعد صحيحة بعد تغيّر أحد المصادر. | متوقف حاليًا | مفتوح المصدر (MIT) |
+| **[Kazma T3](https://github.com/KazmaAI/KazT3)** | يدفع قائمة مهامك حتى الدمج بعدة وكلاء برمجة في وقت واحد. | متوقف حاليًا | مفتوح المصدر (MIT) |
 
 ### كيف نعمل
 
