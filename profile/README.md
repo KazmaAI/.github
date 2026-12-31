@@ -107,7 +107,7 @@ See what else KazmaAI is building on the
   <img src="https://raw.githubusercontent.com/KazmaAI/kazma/main/docs/screenshots/chat-ar.png" alt="المحادثة في كاظمه بالعربية: إجابة مع الذاكرة التي استخدمتها والخطوات التي اتخذتها" width="100%">
 </p>
 
-### [KazVault](https://github.com/KazmaAI/KazVault)
+### [خزنة KazVault](https://github.com/KazmaAI/KazVault)
 
 خزنة شخصية محمولة للأسرار ومفاتيح API والملاحظات الخاصة. تبقى خزنتك على قرص جهازك،
 ويعمل مساعدها الذكي محليًا عبر Ollama، أو في السحابة إن سمحت بذلك. وهي مفتوحة
