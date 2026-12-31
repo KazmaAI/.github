@@ -1,83 +1,56 @@
-<div align="center">
-
-  <a href="https://kazma.ai/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KazmaAI/kazma/main/kazma-ui/kazma_ui/static/img/kazma-logo-dark-theme.png">
-      <img src="https://raw.githubusercontent.com/KazmaAI/kazma/main/kazma-ui/kazma_ui/static/img/kazma-logo.png" alt="Kazma" height="80">
-    </picture>
-  </a>
-
-  <p><strong>AI software built in Kuwait, with English and Arabic as equals.</strong></p>
-
-  <b><a href="https://kazma.ai/">Website</a></b> ·
-  <b><a href="https://kazma.ai/docs/">Documentation</a></b> ·
-  <b><a href="https://kazma.ai/projects/">Projects</a></b> ·
-  <b><a href="https://x.com/KazmaAI">X</a></b> ·
-  <b><a href="#العربية">العربية</a></b>
-
-</div>
-
-## [Kazma](https://github.com/KazmaAI/kazma)
-
-**The AI agent that asks before it acts.**
-
-Kazma is an open-source AI agent that runs on your own computer, with the
-models you choose, cloud or local. Talk to it in the browser, the
-terminal, Telegram, Discord or Slack, and on WhatsApp once you connect your own
-Meta app.
-
-- **It asks first.** Shell commands, file changes, email, messages and posts
-  wait for your approval.
-- **It remembers you.** It keeps facts across chats, shows which memories each
-  answer used, and forgets when you ask.
-- **It does the work.** It researches the web with sources, reads your
-  documents, works on your code, and manages your reminders, email and calendar.
-- **You host it.** Your chats and memory are stored in your own install.
-- **It is straight with you.** When something fails, Kazma says so instead of
-  inventing an answer.
-
-### Spaces: one Kazma for several people
-
-Share your Kazma with your family or a small team. With
-[Spaces](https://kazma.ai/docs/spaces/), each person has a space of their own
-for their chats, memory, documents and connected accounts. Nobody else can open
-it in Kazma, the admin included. In a shared space, several people talk with
-Kazma in the same chat.
-
-Spaces is off until you switch it on. It keeps people apart from each other,
-not from whoever runs the computer, who can still read its disk.
-
-**[Install Kazma](https://kazma.ai/docs/quickstart/)** ·
-[What it can do](https://kazma.ai/docs/what-is-kazma/) ·
-[Prompt injection, measured](https://kazma.ai/docs/security/prompt-injection/) ·
-[Source code](https://github.com/KazmaAI/kazma)
-
-<a href="https://github.com/KazmaAI/kazma/releases"><img src="https://img.shields.io/github/v/release/KazmaAI/kazma?style=flat-square&label=Release" alt="Latest release"></a>
-<a href="https://github.com/KazmaAI/kazma/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square" alt="MIT License"></a>
-<a href="https://github.com/KazmaAI/kazma/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/KazmaAI/kazma/ci.yml?branch=main&style=flat-square&label=CI" alt="CI status"></a>
-<a href="https://scorecard.dev/viewer/?uri=github.com/KazmaAI/kazma"><img src="https://img.shields.io/ossf-scorecard/github.com/KazmaAI/kazma?style=flat-square&label=OpenSSF%20Scorecard" alt="OpenSSF Scorecard"></a>
-
 <p align="center">
-  <img src="https://raw.githubusercontent.com/KazmaAI/.github/main/profile/chat-en.png" alt="Kazma's chat: an answer with the memory it used and the steps it took" width="100%">
+  <a href="https://kazma.ai/about/"><img src="https://raw.githubusercontent.com/KazmaAI/.github/main/profile/banner.webp" alt="KazmaAI: AI software, built in Kuwait. A stone well on the Kuwaiti coast at dusk, with blue paths leading to a caravan and a sailing dhow." width="100%"></a>
 </p>
 
-## [KazVault](https://github.com/KazmaAI/KazVault)
+<p align="center">
+  <b><a href="https://kazma.ai/">Website</a></b> ·
+  <b><a href="https://kazma.ai/projects/">Projects</a></b> ·
+  <b><a href="https://kazma.ai/about/">About</a></b> ·
+  <b><a href="https://x.com/KazmaAI">X</a></b> ·
+  <b><a href="https://t.me/kazmaai">Telegram</a></b> ·
+  <b><a href="#العربية">العربية</a></b>
+</p>
 
-A portable personal vault for secrets, API keys and private notes. Your vault
-stays on your own disk, and its AI assistant runs locally with Ollama, or in
-the cloud if you allow it. Open source (GPL-3.0).
+KazmaAI is based in Kuwait and builds AI products for people and businesses in
+the Gulf and beyond. We design them in English and Arabic from the start, and we
+leave the decisions to people.
 
-See what else KazmaAI is building on the
-[projects page](https://kazma.ai/projects/).
+## What we build
 
-## Take part
+| Product | What it does | Stage | Source |
+|---|---|---|---|
+| **[Kazma](https://github.com/KazmaAI/kazma)** | An AI agent on your own computer that remembers you and asks before it acts. | Released | Open source (MIT) |
+| **[Kazma Vault](https://github.com/KazmaAI/KazVault)** | Keeps keys, tokens, commands and notes in one encrypted vault on your own computer. | Beta | Open source (GPL&nbsp;v3) |
+| **[Kazma Social](https://kazma.ai/apps/kazma-social/)** | An agent for social accounts that asks a person before it replies. | Coming soon | Will be open source |
+| **[Wenah](https://kazma.ai/apps/wenah/)** | Ask in a chat where to find something in Kuwait, and get nearby shops as the answer. | Coming soon | — |
+| **[KCA](https://kazma.ai/apps/kca/)** | A company workspace that counts work as done when someone has approved it. | Alpha | Closed source |
+| **[HypertFit](https://kazma.ai/apps/hypertfit/)** | A coach sets a dated program, and the athlete trains and eats to today's plan. | Alpha | Closed source |
+| **[ShipX](https://kazma.ai/apps/shipx/)** | An AI agent that answers customers and takes orders in WhatsApp for shops in Kuwait. | Alpha | Closed source |
 
-| You want to | Go to |
-|---|---|
-| Ask a question or share an idea | [Discussions](https://github.com/KazmaAI/kazma/discussions) |
-| Report a bug | [Issues](https://github.com/KazmaAI/kazma/issues) |
-| Contribute code, documentation or a skill | [Contributing guide](https://github.com/KazmaAI/kazma/blob/main/CONTRIBUTING.md) |
-| Report a security problem privately | [Security policy](https://github.com/KazmaAI/kazma/blob/main/SECURITY.md) |
+## How we work
+
+- **People decide.** By default, Kazma asks before it runs a command, changes a
+  file or sends an email. KCA counts work as done when someone has approved it.
+- **English and Arabic are equals.** Right-to-left layouts and Gulf dialects are
+  part of the design from the start, not a translation added later.
+- **On your own machine.** Kazma and Kazma Vault run on your computer, and KCA on
+  the company's own. A cloud model you connect receives the context sent to it.
+- **We show what doesn't work.** Our
+  [benchmarks](https://kazma.ai/benchmarks/) list failures and limits beside the
+  scores. When a tool of ours isn't good enough, we
+  [pause it and say why](https://kazma.ai/apps/kazma-proof/).
+
+## Where the name comes from
+
+Kazma (كاظمه) was a coastal oasis in Kuwait. Travellers drank from its
+freshwater wells, and trade routes met there. [Read the story](https://kazma.ai/about/).
+
+## Get in touch
+
+- **Questions and ideas about Kazma:** [Discussions](https://github.com/KazmaAI/kazma/discussions)
+- **Contribute to Kazma:** [Contributing guide](https://github.com/KazmaAI/kazma/blob/main/CONTRIBUTING.md)
+- **Report a security problem in private:** [Kazma's security policy](https://github.com/KazmaAI/kazma/blob/main/SECURITY.md)
+- **Other products and anything else:** [admin@kazma.ai](mailto:admin@kazma.ai)
 
 ---
 
@@ -85,64 +58,50 @@ See what else KazmaAI is building on the
 
 ## العربية
 
-**برمجيات ذكاء اصطناعي تُطوَّر في الكويت، بالعربية والإنجليزية على حدٍّ سواء.**
+مقرّ KazmaAI في الكويت، وهي تطوّر منتجات ذكاء اصطناعي للأفراد والشركات في الخليج
+وخارجه. نصمّمها بالعربية والإنجليزية من البداية، ونترك القرار للإنسان.
 
 <b><a href="https://kazma.ai/ar/">الموقع</a></b> ·
-<b><a href="https://kazma.ai/ar/docs/">التوثيق</a></b> ·
 <b><a href="https://kazma.ai/ar/projects/">المشاريع</a></b> ·
-<b><a href="https://x.com/KazmaAI">X</a></b>
+<b><a href="https://kazma.ai/ar/about/">من نحن</a></b> ·
+<b><a href="https://x.com/KazmaAI">X</a></b> ·
+<b><a href="https://t.me/kazmaai">تيليجرام</a></b> ·
+<b><a href="#what-we-build">English</a></b>
 
-### [كاظمه](https://github.com/KazmaAI/kazma/blob/main/README.ar.md)
+### منتجاتنا
 
-**مساعدة ذكاء اصطناعي تستأذنك قبل أن تتصرّف.**
+| المنتج | ماذا يفعل | المرحلة | المصدر |
+|---:|---:|---:|---:|
+| **[كاظمه](https://github.com/KazmaAI/kazma/blob/main/README.ar.md)** | وكيل ذكاء اصطناعي على حاسوبك، يتذكّرك ويستأذنك قبل أن يتصرّف. | متاح | مفتوح المصدر (MIT) |
+| **[Kazma Vault](https://github.com/KazmaAI/KazVault)** | يحفظ المفاتيح ورموز الوصول والأوامر والملاحظات في خزنة مشفّرة واحدة على جهازك. | نسخة تجريبية | مفتوح المصدر (GPL&nbsp;v3) |
+| **[Kazma Social](https://kazma.ai/ar/apps/kazma-social/)** | وكيل لحسابات التواصل الاجتماعي يستأذن شخصًا قبل أن يردّ. | قريبًا | سيكون مفتوح المصدر |
+| **[Wenah](https://kazma.ai/ar/apps/wenah/)** | تسأل في محادثة أين تجد ما تبحث عنه في الكويت، فيأتيك الجواب بمحلات قريبة. | قريبًا | — |
+| **[KCA](https://kazma.ai/ar/apps/kca/)** | مساحة عمل للشركة لا تَعدّ العمل منجزًا إلا بعد اعتماده. | مرحلة ألفا | مغلق المصدر |
+| **[HypertFit](https://kazma.ai/ar/apps/hypertfit/)** | يضع المدرب برنامجًا بتواريخه، ويتمرّن المتدرب ويأكل وفق خطة يومه. | مرحلة ألفا | مغلق المصدر |
+| **[ShipX](https://kazma.ai/ar/apps/shipx/)** | وكيل ذكاء اصطناعي يردّ على العملاء ويستقبل الطلبات في واتساب لمتاجر الكويت. | مرحلة ألفا | مغلق المصدر |
 
-كاظمه مفتوحة المصدر، وتعمل على حاسوبك بالنماذج التي تختارها، سحابية كانت أو
-محلية. تحادثها عبر المتصفح أو الطرفية أو تيليجرام أو ديسكورد أو سلاك، وعبر واتساب
-بعد أن تربط تطبيق Meta الخاص بك.
+### كيف نعمل
 
-- **تستأذنك أولًا.** أوامر الطرفية وتغييرات الملفات والبريد والرسائل والمنشورات
-  تنتظر موافقتك.
-- **تتذكّرك.** تحفظ الحقائق من محادثة إلى أخرى، وتعرض الذكريات التي استندت إليها
-  كل إجابة، وتنسى ما تطلب نسيانه.
-- **تنجز العمل.** تبحث في الويب مع ذكر المصادر، وتقرأ مستنداتك، وتعمل على شيفرتك،
-  وتدير تذكيراتك وبريدك وتقويمك.
-- **تستضيفها بنفسك.** تُحفظ محادثاتك وذاكرتك في نسختك أنت من كاظمه.
-- **تصارحك.** حين يفشل شيء، تقول لك ذلك بدلًا من أن تختلق جوابًا.
+- **القرار للإنسان.** تستأذنك كاظمه افتراضيًا قبل أن تشغّل أمرًا أو تغيّر ملفًا أو ترسل
+  بريدًا. ويَعدّ KCA العمل منجزًا عندما يعتمده شخص.
+- **العربية والإنجليزية على حدٍّ سواء.** الواجهات من اليمين إلى اليسار واللهجات
+  الخليجية جزء من التصميم منذ البداية، وليست ترجمة تُضاف لاحقًا.
+- **على جهازك أنت.** تعمل كاظمه وKazma Vault على حاسوبك، ويعمل KCA على جهاز الشركة
+  نفسها. وإن ربطت نموذجًا سحابيًا، فإنه يتلقّى السياق الذي يُرسل إليه.
+- **نعرض ما لم ينجح.** تبيّن [اختباراتنا](https://kazma.ai/ar/benchmarks/) الإخفاقات
+  والحدود إلى جانب النتائج. وحين لا تكون إحدى أدواتنا جيدة بما يكفي،
+  [نوقفها ونذكر السبب](https://kazma.ai/ar/apps/kazma-proof/).
 
-#### المساحات: كاظمه واحدة لعدة أشخاص
+### من أين جاء الاسم
 
-شارك كاظمه مع عائلتك أو مع فريق صغير. مع
-[المساحات](https://kazma.ai/ar/docs/spaces/) تكون لكل شخص مساحة خاصة به لمحادثاته
-وذاكرته ومستنداته وحساباته المتصلة، لا يفتحها في كاظمه أحد غيره، ولا حتى المسؤول. وفي
-المساحة المشتركة يتحدث عدة أشخاص مع كاظمه في المحادثة نفسها.
+كانت كاظمه واحةً ساحليةً في الكويت، يشرب المسافرون من آبارها العذبة وتلتقي فيها طرق التجارة.
+[اقرأ الحكاية](https://kazma.ai/ar/about/).
 
-تبقى المساحات غير مفعّلة حتى تفعّلها أنت. وهي تفصل الأشخاص بعضهم عن بعض، لا عمّن يشغّل
-الحاسوب، فهو يستطيع قراءة قرصه.
+### تواصل معنا
 
-**[ثبّت كاظمه](https://kazma.ai/ar/docs/quickstart/)** ·
-[ما الذي تستطيع فعله](https://kazma.ai/ar/docs/what-is-kazma/) ·
-[حقن التعليمات بالأرقام](https://kazma.ai/ar/docs/security/prompt-injection/) ·
-[الشيفرة المصدرية](https://github.com/KazmaAI/kazma)
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/KazmaAI/.github/main/profile/chat-ar.png" alt="المحادثة في كاظمه بالعربية: إجابة مع الذاكرة التي استخدمتها والخطوات التي اتخذتها" width="100%">
-</p>
-
-### [خزنة KazVault](https://github.com/KazmaAI/KazVault)
-
-خزنة شخصية محمولة للأسرار ومفاتيح API والملاحظات الخاصة. تبقى خزنتك على قرص جهازك،
-ويعمل مساعدها الذكي محليًا عبر Ollama، أو في السحابة إن سمحت بذلك. وهي مفتوحة
-المصدر برخصة GPL-3.0.
-
-اطّلع على ما تطوّره KazmaAI أيضًا في [صفحة المشاريع](https://kazma.ai/ar/projects/).
-
-### شارك معنا
-
-| الغرض | الصفحة |
-|---:|---:|
-| طرح سؤال أو اقتراح فكرة | [النقاشات](https://github.com/KazmaAI/kazma/discussions) |
-| الإبلاغ عن خلل | [البلاغات](https://github.com/KazmaAI/kazma/issues) |
-| المساهمة بشيفرة أو توثيق أو مهارة | [دليل المساهمة](https://github.com/KazmaAI/kazma/blob/main/CONTRIBUTING.md) (بالإنجليزية) |
-| الإبلاغ عن مشكلة أمنية بسرّية | [سياسة الأمان](https://github.com/KazmaAI/kazma/blob/main/SECURITY.ar.md) |
+- **أسئلة وأفكار عن كاظمه:** [النقاشات](https://github.com/KazmaAI/kazma/discussions)
+- **المساهمة في كاظمه:** [دليل المساهمة](https://github.com/KazmaAI/kazma/blob/main/CONTRIBUTING.md) (بالإنجليزية)
+- **الإبلاغ عن مشكلة أمنية بسرّية:** [سياسة أمان كاظمه](https://github.com/KazmaAI/kazma/blob/main/SECURITY.ar.md)
+- **المنتجات الأخرى وأي شيء آخر:** <a dir="ltr" href="mailto:admin@kazma.ai">admin@kazma.ai</a>
 
 </div>
