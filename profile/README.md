@@ -26,6 +26,8 @@ leave the decisions to people.
 | **[KCA](https://kazma.ai/apps/kca/)** | A company workspace that counts work as done when someone has approved it. | Alpha | Closed source |
 | **[HypertFit](https://kazma.ai/apps/hypertfit/)** | A coach sets a dated program, and the athlete trains and eats to today's plan. | Alpha | Closed source |
 | **[ShipX](https://kazma.ai/apps/shipx/)** | An AI agent that answers customers and takes orders in WhatsApp for shops in Kuwait. | Alpha | Closed source |
+| **[Kazma Proof](https://github.com/KazmaAI/KazProof)** | Shows which statements in your docs, pages and translations are wrong after a source changes. | Paused | Public code |
+| **[Kazma T3](https://github.com/KazmaAI/KazT3)** | Moves a task list forward to merge with several AI coding agents at once. | Paused | Public code |
 
 ## How we work
 
@@ -37,8 +39,9 @@ leave the decisions to people.
   the company's own. A cloud model you connect receives the context sent to it.
 - **We show what doesn't work.** Our
   [benchmarks](https://kazma.ai/benchmarks/) list failures and limits beside the
-  scores. When a tool of ours isn't good enough, we
-  [pause it and say why](https://kazma.ai/apps/kazma-proof/).
+  scores. When a tool of ours isn't good enough, we pause it
+  and say why, as with [Kazma Proof](https://kazma.ai/apps/kazma-proof/) and
+  [Kazma T3](https://kazma.ai/apps/kazma-t3/).
 
 ## Where the name comes from
 
@@ -79,6 +82,8 @@ freshwater wells, and trade routes met there. [Read the story](https://kazma.ai/
 | **[KCA](https://kazma.ai/ar/apps/kca/)** | مساحة عمل للشركة لا تَعدّ العمل منجزًا إلا بعد اعتماده. | مرحلة ألفا | مغلق المصدر |
 | **[HypertFit](https://kazma.ai/ar/apps/hypertfit/)** | يضع المدرب برنامجًا بتواريخه، ويتمرّن المتدرب ويأكل وفق خطة يومه. | مرحلة ألفا | مغلق المصدر |
 | **[ShipX](https://kazma.ai/ar/apps/shipx/)** | وكيل ذكاء اصطناعي يردّ على العملاء ويستقبل الطلبات في واتساب لمتاجر الكويت. | مرحلة ألفا | مغلق المصدر |
+| **[Kazma Proof](https://github.com/KazmaAI/KazProof/blob/main/README.ar.md)** | يبيّن أي العبارات في وثائقك وصفحاتك وترجماتك لم تعد صحيحة بعد تغيّر أحد المصادر. | متوقف حاليًا | شيفرته منشورة |
+| **[Kazma T3](https://github.com/KazmaAI/KazT3)** | يدفع قائمة مهامك حتى الدمج بعدة وكلاء برمجة في وقت واحد. | متوقف حاليًا | شيفرته منشورة |
 
 ### كيف نعمل
 
@@ -90,7 +95,8 @@ freshwater wells, and trade routes met there. [Read the story](https://kazma.ai/
   نفسها. وإن ربطت نموذجًا سحابيًا، فإنه يتلقّى السياق الذي يُرسل إليه.
 - **نعرض ما لم ينجح.** تبيّن [اختباراتنا](https://kazma.ai/ar/benchmarks/) الإخفاقات
   والحدود إلى جانب النتائج. وحين لا تكون إحدى أدواتنا جيدة بما يكفي،
-  [نوقفها ونذكر السبب](https://kazma.ai/ar/apps/kazma-proof/).
+  نوقفها ونذكر السبب، كما فعلنا مع [Kazma Proof](https://kazma.ai/ar/apps/kazma-proof/)
+  و[Kazma T3](https://kazma.ai/ar/apps/kazma-t3/).
 
 ### من أين جاء الاسم
 
