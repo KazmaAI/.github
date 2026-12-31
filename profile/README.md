@@ -58,7 +58,7 @@ not from whoever runs the computer, who can still read its disk.
 <a href="https://scorecard.dev/viewer/?uri=github.com/KazmaAI/kazma"><img src="https://img.shields.io/ossf-scorecard/github.com/KazmaAI/kazma?style=flat-square&label=OpenSSF%20Scorecard" alt="OpenSSF Scorecard"></a>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/KazmaAI/kazma/main/docs/screenshots/chat-en.png" alt="Kazma's chat: an answer with the memory it used and the steps it took" width="100%">
+  <img src="https://raw.githubusercontent.com/KazmaAI/.github/main/profile/chat-en.png" alt="Kazma's chat: an answer with the memory it used and the steps it took" width="100%">
 </p>
 
 ## [KazVault](https://github.com/KazmaAI/KazVault)
@@ -125,7 +125,7 @@ See what else KazmaAI is building on the
 [الشيفرة المصدرية](https://github.com/KazmaAI/kazma)
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/KazmaAI/kazma/main/docs/screenshots/chat-ar.png" alt="المحادثة في كاظمه بالعربية: إجابة مع الذاكرة التي استخدمتها والخطوات التي اتخذتها" width="100%">
+  <img src="https://raw.githubusercontent.com/KazmaAI/.github/main/profile/chat-ar.png" alt="المحادثة في كاظمه بالعربية: إجابة مع الذاكرة التي استخدمتها والخطوات التي اتخذتها" width="100%">
 </p>
 
 ### [خزنة KazVault](https://github.com/KazmaAI/KazVault)
