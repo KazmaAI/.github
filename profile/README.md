@@ -36,6 +36,17 @@ Meta app.
 - **It is straight with you.** When something fails, Kazma says so instead of
   inventing an answer.
 
+### Spaces: one Kazma for several people
+
+Share your Kazma with your family or a small team. With
+[Spaces](https://kazma.ai/docs/spaces/), each person has a space of their own
+for their chats, memory, documents and connected accounts. Nobody else can open
+it in Kazma, the admin included. In a shared space, several people talk with
+Kazma in the same chat.
+
+Spaces is off until you switch it on. It keeps people apart from each other,
+not from whoever runs the computer, who can still read its disk.
+
 **[Install Kazma](https://kazma.ai/docs/quickstart/)** ·
 [What it can do](https://kazma.ai/docs/what-is-kazma/) ·
 [Prompt injection, measured](https://kazma.ai/docs/security/prompt-injection/) ·
@@ -97,6 +108,16 @@ See what else KazmaAI is building on the
   وتدير تذكيراتك وبريدك وتقويمك.
 - **تستضيفها بنفسك.** تُحفظ محادثاتك وذاكرتك في نسختك أنت من كاظمه.
 - **تصارحك.** حين يفشل شيء، تقول لك ذلك بدلًا من أن تختلق جوابًا.
+
+#### المساحات: كاظمه واحدة لعدة أشخاص
+
+شارك كاظمه مع عائلتك أو مع فريق صغير. مع
+[المساحات](https://kazma.ai/ar/docs/spaces/) تكون لكل شخص مساحة خاصة به لمحادثاته
+وذاكرته ومستنداته وحساباته المتصلة، لا يفتحها في كاظمه أحد غيره، ولا حتى المسؤول. وفي
+المساحة المشتركة يتحدث عدة أشخاص مع كاظمه في المحادثة نفسها.
+
+تبقى المساحات غير مفعّلة حتى تفعّلها أنت. وهي تفصل الأشخاص بعضهم عن بعض، لا عمّن يشغّل
+الحاسوب، فهو يستطيع قراءة قرصه.
 
 **[ثبّت كاظمه](https://kazma.ai/ar/docs/quickstart/)** ·
 [ما الذي تستطيع فعله](https://kazma.ai/ar/docs/what-is-kazma/) ·
