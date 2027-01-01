@@ -21,7 +21,7 @@ leave the decisions to people.
 |---|---|---|---|
 | **[Kazma](https://github.com/KazmaAI/kazma)** | An AI agent on your own computer that remembers you and asks before it acts. | Released | Open source (MIT) |
 | **[Kazma Vault](https://github.com/KazmaAI/KazVault)** | Keeps keys, tokens, commands and notes in one encrypted vault on your own computer. | Beta | Open source (GPL&nbsp;v3) |
-| **[Kazma Social](https://kazma.ai/apps/kazma-social/)** | An agent for social accounts that asks a person before it replies. | Coming soon | Will be open source |
+| **[Kazma Social](https://github.com/KazmaAI/KazSocial)** | An agent for social accounts that asks a person before it replies. | Not tested with real accounts | Open source (MIT) |
 | **[Wenah](https://kazma.ai/apps/wenah/)** | Ask in a chat where to find something in Kuwait, and get nearby shops as the answer. | Coming soon | — |
 | **[KCA](https://kazma.ai/apps/kca/)** | A company workspace that counts work as done when someone has approved it. | Alpha | Closed source |
 | **[HypertFit](https://kazma.ai/apps/hypertfit/)** | A coach sets a dated program, and the athlete trains and eats to today's plan. | Alpha | Closed source |
@@ -77,7 +77,7 @@ freshwater wells, and trade routes met there. [Read the story](https://kazma.ai/
 |---:|---:|---:|---:|
 | **[كاظمه](https://github.com/KazmaAI/kazma/blob/main/README.ar.md)** | وكيل ذكاء اصطناعي على حاسوبك، يتذكّرك ويستأذنك قبل أن يتصرّف. | متاح | مفتوح المصدر (MIT) |
 | **[Kazma Vault](https://github.com/KazmaAI/KazVault)** | يحفظ المفاتيح ورموز الوصول والأوامر والملاحظات في خزنة مشفّرة واحدة على جهازك. | نسخة تجريبية | مفتوح المصدر (GPL&nbsp;v3) |
-| **[Kazma Social](https://kazma.ai/ar/apps/kazma-social/)** | وكيل لحسابات التواصل الاجتماعي يستأذن شخصًا قبل أن يردّ. | قريبًا | سيكون مفتوح المصدر |
+| **[Kazma Social](https://github.com/KazmaAI/KazSocial)** | وكيل لحسابات التواصل الاجتماعي يستأذن شخصًا قبل أن يردّ. | لم يُجرَّب بحسابات حقيقية | مفتوح المصدر (MIT) |
 | **[Wenah](https://kazma.ai/ar/apps/wenah/)** | تسأل في محادثة أين تجد ما تبحث عنه في الكويت، فيأتيك الجواب بمحلات قريبة. | قريبًا | — |
 | **[KCA](https://kazma.ai/ar/apps/kca/)** | مساحة عمل للشركة لا تَعدّ العمل منجزًا إلا بعد اعتماده. | مرحلة ألفا | مغلق المصدر |
 | **[HypertFit](https://kazma.ai/ar/apps/hypertfit/)** | يضع المدرب برنامجًا بتواريخه، ويتمرّن المتدرب ويأكل وفق خطة يومه. | مرحلة ألفا | مغلق المصدر |
